@@ -1,0 +1,15 @@
+{
+  "name": "zhishidao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "知识岛大冒险 · 小学 1-6 年级语数英教材同步闯关（纯静态 H5 + CloudBase 周排行榜）",
+  "type": "module",
+  "scripts": {
+    "extract": "node tools/extract-legacy.mjs",
+    "validate": "node tools/validate.mjs",
+    "build": "node tools/build-packs.mjs",
+    "smoke": "node tools/smoke.mjs",
+    "test:fn": "node tools/test-leaderboard.mjs",
+    "serve": "npx --yes serve -l 5173 ."
+  }
+}
